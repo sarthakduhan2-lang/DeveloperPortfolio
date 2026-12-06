@@ -1,0 +1,11 @@
+==========================================
+System Report | Sarthak Duhan | Roll: YOUR_ROLL_NO | Date: Sun Dec  6 09:00:37 UTC 2026
+==========================================
+CPU:  (16 cores)
+
+Top 3 Processes by CPU:
+    PID COMMAND         %CPU
+      1 systemd          2.1
+    180 networkd-dispat  0.8
+     86 systemd-udevd    0.7
+Report generated successfully.
