@@ -1,11 +1,11 @@
 ==========================================
-System Report | Sarthak Duhan | Roll: YOUR_ROLL_NO | Date: Sun Dec  6 09:00:37 UTC 2026
+System Report | Sarthak Duhan | Roll: 2601630024 | Date: Sun Dec  6 09:21:33 UTC 2026
 ==========================================
-CPU:  (16 cores)
-
+CPU: 11th Gen Intel(R) Core(TM) i9-11950H @ 2.60GHz (16 cores)
+Memory: Total=7.6Gi, Used=571Mi
 Top 3 Processes by CPU:
     PID COMMAND         %CPU
-      1 systemd          2.1
-    180 networkd-dispat  0.8
-     86 systemd-udevd    0.7
+      1 systemd          0.0
+     86 systemd-udevd    0.0
+     44 systemd-journal  0.0
 Report generated successfully.
